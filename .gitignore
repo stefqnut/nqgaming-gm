@@ -1,0 +1,4 @@
+*.amx
+*.rec
+*.log
+scriptfiles/users/*.ini
